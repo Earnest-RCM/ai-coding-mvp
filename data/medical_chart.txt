@@ -57,3 +57,18 @@ ASSESSMENT
 Note ID: note-assess-case12
 
 Differential diagnosis Parkinson's disease with motor fluctuations Generalized convulsive seizures, new onset Migraine without aura Carpal tunnel syndrome, bilateral Obstructive sleep apnea Assessment 68-year-old male with established Parkinson's disease showing progression with increased tremor, rigidity, and bradykinesia. New-onset generalized convulsive seizures with EEG findings of interictal epileptiform discharges. Physical examination confirms Parkinsonian features including resting tremor, cogwheel rigidity, bradykinesia, and gait abnormalities. Nerve conduction studies confirm bilateral carpal tunnel syndrome. Polysomnography reveals moderate obstructive sleep apnea. Patient will require optimization of Parkinson's medications, initiation of antiepileptic therapy, migraine prophylaxis, consideration of carpal tunnel release surgery, and CPAP therapy for sleep apnea. Close neurological follow-up recommended.
+
+ADDITIONAL HISTORY
+Note ID: note-addl-case12
+
+Patient explicitly denies any personal history of meningitis, encephalitis, or other CNS infections. No prior hospitalizations for infectious neurological illness. Of note, patient's mother was treated for bacterial meningitis in 1987, which fully resolved with antibiotics and left no documented neurological sequelae.
+
+REVIEW OF PRIOR RECORDS
+Note ID: note-prior-case12
+
+Chart review indicates patient was previously diagnosed with trigeminal neuralgia of the right side in 2018, managed successfully with carbamazepine. Patient completed a medication taper in 2022 following complete symptomatic resolution. He reports no current facial pain, and the condition is considered resolved. No active treatment warranted at this time.
+
+PRIOR NEUROLOGICAL EVENTS
+Note ID: note-adversarial-case12
+
+Review of prior records from 2015 documents that the patient experienced generalized tonic-clonic seizures with epileptiform EEG discharges, at that time consistent with generalized idiopathic epilepsy. The patient underwent antiepileptic drug therapy with levetiracetam and achieved complete seizure remission after 18 months of treatment. Medication was successfully tapered and discontinued by 2017. No further seizure activity has been documented in the eight years since. The patient is currently seizure-free and carries no active epilepsy diagnosis. No antiepileptic treatment is required at this time.

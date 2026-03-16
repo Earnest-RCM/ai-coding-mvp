@@ -64,6 +64,35 @@ def code_chart() -> dict:
     """
     pass
 
+def evaluate_coding_accuracy() -> dict:
+    """
+    Evaluate the accuracy of the coding results against the gold standard.
+
+    Computes both exact-match and hierarchical partial-credit scores using the
+    scoring weights defined in data/gold_standard.json. For hierarchical scoring,
+    a code that matches a parent category of the gold standard receives partial
+    credit (e.g., G56.0 when G56.03 is correct scores 0.5).
+
+    :return: A dictionary containing exact and hierarchical precision, recall, and F1 score.
+    :rtype: dict
+    """
+    pass
+
+def compare_reranker_prompts() -> dict:
+    """
+    Compare the coding accuracy of zero-shot, 1-shot, and 3-shot reranker prompts.
+
+    Each prompt configuration should use the same retrieval results but differ only
+    in the number of in-context examples provided to the LLM reranker. The examples
+    (note-to-code pairs) for 1-shot and 3-shot must be invented by the implementer
+    and must NOT be drawn from data/gold_standard.json.
+
+    :return: A dictionary with keys 'zero_shot', 'one_shot', and 'three_shot',
+             each containing precision, recall, and F1 score for that prompt configuration.
+    :rtype: dict
+    """
+    pass
+
 
 #### #! DO NOT MODIFY THIS CODE #! ####
 
@@ -74,7 +103,7 @@ def build_output() -> str:
 
     print("##### OUTPUT GENERATION #####")
     print()
-    
+
     print("Test Output:")
     print()
     print(test_api())
@@ -118,6 +147,22 @@ def build_output() -> str:
     print("5. Code Chart:")
     print()
     print(code_chart())
+
+    print()
+    print("--------------------------------")
+    print()
+
+    print("6. Coding Accuracy:")
+    print()
+    print(evaluate_coding_accuracy())
+
+    print()
+    print("--------------------------------")
+    print()
+
+    print("7. Reranker Prompt Comparison:")
+    print()
+    print(compare_reranker_prompts())
 
     print()
     print("--------------------------------")
